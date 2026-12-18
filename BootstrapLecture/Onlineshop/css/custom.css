@@ -1,0 +1,25 @@
+@font-face {
+    font-family: "sofiasans";
+    src: url(../font/Sofia_Sans_Condensed/SofiaSansCondensed-VariableFont_wght.ttf);
+}
+
+*{
+    font-family: "sofiasans";
+}
+
+.logo{
+    width: 150px;
+    height: 90px;
+}
+
+.navword:hover{
+    color: red;
+}
+
+.span{
+    width: 20px;
+    height: 20px;
+    padding-left: 6px;
+    padding-right: 6px;
+    padding-top: 1px;
+}
