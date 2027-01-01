@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skincare</title>
+
+    <link rel="icon" href="images/logo.png">
+
+    <!-- custom css  -->
+    <link rel="stylesheet" href="css/custom.css">
+
+    <!-- bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous">
+        </script>
+
+    <!-- icon  -->
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <script src="fontawesome/js/all.min.js"></script>
+
+</head>
+
+<body data-bs-theme="light">
+    <!-- start nav  -->
+    <nav class="navbar lg:navbar-expand fg-2 shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/logo.png" alt="" class="logo">
+            </a>
+            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog class="drawer drawer-end" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarNavMenuLabel">Skincare</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+                <div class="drawer-body mb-2 md:mb-0">
+                    <ul class="navbar-nav lg:ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link mx-5 navword active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-5 navword active" aria-current="page" href="product.html">Product</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-5 navword active" href="promotion.html">Promotion</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-5 navword active" href="faq.html">FAQ</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-5 navword active" href="about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link mx-5 navword active" href="contact.html">Contact</a>
+                        </li>
+                        <li>
+                            <div class="d-inline-block">
+                                <a href="login.html" class="fg-black text-decoration-none mx-5 navword active"><i
+                                        class="fa-regular fa-user"></i></a>
+                                <a href="wishlist.html" class="fg-black text-decoration-none mx-5 navword active"><i
+                                        class="fa-regular fa-heart"></i></a>
+                                <a href="cart.html" class="fg-black text-decoration-none mx-5 navword active"><i
+                                        class="fa-solid fa-cart-shopping"></i></a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+    <!-- end nav  -->
+
+    <!-- start login  -->
+    <div class="container">
+        <div class="card login_card m-auto">
+            <h4 class="fw-bold text-center mt-9">Sign in/ Sign up</h4>
+            <div class="card-body ">
+
+                <label for="name">Name</label>
+                <input type="text" name="name" id="email" placeholder="Enter your name" class="w-70 p-1 border rounded-9">
+                <br>
+                
+                <label for="email">Email Address</label>
+                <input type="email" name="email" id="email" placeholder="Enter your email" class="w-70 p-1 border rounded-9">
+                <br>
+
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" placeholder="Enter your password" class="w-70 p-1 border rounded-9">
+                <br><br>
+
+                <a href="" class="btn-outline carousel_btn m-auto p-3 px-12 border rounded-9">Continue</a>
+            </div>
+        </div>
+    </div>
+    <!-- end login  -->
+
+    <!-- start footer  -->
+    <footer class="footer footer_style fg-white mt-12">
+        <div class="container py-12">
+            <div class="row">
+                <div class="col-12 md:col-4">
+                    <img src="images/logo_rb.png" alt="" class="w-5">
+                    <p>Making every skincare moment feel a little more special.</p>
+
+                    <div>
+                        <a href="https://www.facebook.com/share/1FWrrjyqee/"
+                            class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-facebook-f me-3"></i>
+                        </a>
+                        <a href="" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-tiktok me-3"></i>
+                        </a>
+                        <a href="https://t.me/dajiahao_hao" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-telegram me-3"></i>
+                        </a>
+                        <a href="https://x.com/a_tiny_star8" class="fg-white text-decoration-none fs-lg">
+                            <i class="fa-brands fa-twitter me-3"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 md:col-2">
+                    <h4 class="mb-5">Quick Links</h4>
+                    <div>
+                        <a href="index.html" class="footer_nav_item mb-3 d-block text-decoration-none">Home</a>
+                        <a href="product.html" class="footer_nav_item mb-3 d-block text-decoration-none">Product</a>
+                        <a href="promotion.html" class="footer_nav_item mb-3 d-block text-decoration-none">Promotion</a>
+                        <a href="about.html" class="footer_nav_item mb-3 d-block text-decoration-none">About</a>
+                        <a href="contact.html" class="footer_nav_item mb-3 d-block text-decoration-none">Contact</a>
+                    </div>
+                </div>
+                <div class="col-6 md:col-3">
+                    <h4 class="mb-5">Customer Service</h4>
+                    <div>
+                        <a href="faq.html" class="footer_nav_item mb-3 d-block text-decoration-none">FAQ</a>
+                        <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">Shipping & Returns</a>
+                        <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">Privacy Policy</a>
+                        <a href="" class="footer_nav_item mb-3 d-block text-decoration-none">Terms & Conditions</a>
+                    </div>
+                </div>
+                <div class="col-12 md:col-3">
+                    <h4 class="mb-5">Contact Us</h4>
+                    <p class="footer_nav_item mb-3"><i class="fa-solid fa-location-dot me-2"></i>Yangon</p>
+                    <a href="tel:09951727022" class="footer_nav_item mb-3 d-block text-decoration-none"><i
+                            class="fa-solid fa-phone-volume me-2"></i> +959 951727022</a>
+                    <a href="mailto:shweyeewutthmone7@gmail.com"
+                        class="footer_nav_item mb-3 d-block text-decoration-none"><i
+                            class="fa-solid fa-envelope me-2"></i>shweyeewutthmone7@gmail.com</a>
+                </div>
+            </div>
+            <hr>
+            <p class="text-center fg-white pt-5">
+                CopyRight <i class="fa-regular fa-copyright"></i> 2026 <strong>ShweYee</strong>. All Rights Resurved.
+            </p>
+        </div>
+    </footer>
+    <!-- end footer  -->
+</body>
+
+</html>

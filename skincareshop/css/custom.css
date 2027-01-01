@@ -1,0 +1,132 @@
+@font-face {
+    font-family: "space";
+    src: url(../fonts/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf);
+}
+*{
+    font-family: "space";
+}
+
+/* start nav  */
+.logo{
+    width: 90px;
+}
+
+.navword:hover{
+    color: #9A846E;
+}
+/* end nav  */
+
+/* start carousel  */
+.carousel_img {
+    height: 65vh;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.carousel_content {
+    left: 10%;
+}
+
+.carousel_btn{
+    color: white;
+    background-color: #9A846E;
+}
+/* end carousel  */
+
+/* start best seller  */
+.title_underline{
+    width: 80px;
+    height: 4px;
+    background-color: #9A846E;
+    margin: 10px auto;
+}
+.card_text{
+    margin: auto;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.card_btn{
+    border: solid 1px #9A846E;
+}
+.card_btn:hover{
+    color: white;
+    background-color: #9A846E;
+}
+.btn_fav{
+    width: 40px;
+    height: 40px;
+    color: red;
+}
+.card_text{
+    margin: 5px 0;
+}
+/* end best seller  */
+
+/* start service  */
+.service_icon{
+    color: white;
+    background-color: #9A846E;
+    width: 40px;
+    height: 40px;
+    margin: 0 auto;
+}
+.title_underlines{
+    width: 80px;
+    height: 4px;
+    background-color: #9A846E;
+    margin: 10px 0;
+}
+.service_card{
+    cursor: pointer;
+}
+.service_card:hover{
+    transform: translateY(-5px);
+    transition-duration: .3s;
+}
+/* end service  */
+
+/* start partner  */
+.partner_img{
+    height: 45vh;
+    object-fit: cover;
+    margin: auto;
+    padding: 30px;
+}
+/* end partner */
+
+/* start footer  */
+.footer_style{
+    background-color: #9A846E;
+}
+.footer {
+    margin-top: 100px;
+}
+.footer_nav_item {
+    color: white;
+}
+.footer_nav_item:hover{
+    color: black;
+}
+/* end footer  */
+
+/* start faq  */
+.faq{
+    margin-top: 50px;
+}
+/* end faq  */
+
+/* start login  */
+.login_card{
+    width: 400px;
+    margin-top: 50px;
+}
+/* end login  */
+
+/* start order  */
+.order_card{
+    width: 600px;
+    margin-top: 50px;
+    
+}
+
+
